@@ -1,4 +1,4 @@
-count = int(input("How many numbers do you want to enter? "))
+#count = int(input("How many numbers do you want to enter? "))
 result = int(input("Enter number 1:"))
 
 for i in range(count-1):
@@ -16,5 +16,6 @@ for i in range(count-1):
             number = float(input("Please enter another number. Division by 0 is not possible! "))
         else:
             result /= number
+
     
 print(f"Your result is {result}.")
